@@ -1,0 +1,4 @@
+RESSORGENT V04
+Abra index.html en navegador o Dreamweaver. Mantenga todas las carpetas juntas.
+Estudio web: datos agregados de ENCUESTA.xlsx (172 registros; bases válidas por pregunta), filtros por edad. PDF original incluido sin modificar. No se incluye Excel ni PBIX en el sitio público.
+Pendientes: entrevista Pedro, reel, galería moda vintage definitiva, aprobación final de retrato, revisión de fuentes y pruebas/publicación.
