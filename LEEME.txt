@@ -1,4 +1,8 @@
-RESSORGENT V04
-Abra index.html en navegador o Dreamweaver. Mantenga todas las carpetas juntas.
+RESSORGENT 1.0 — Proyecto integrador · Comunicación Social · 2026-2
+Descomprima el ZIP completo y abra index.html en el navegador o en Dreamweaver. Mantenga las carpetas juntas. No requiere servidor para la navegación local; las fuentes Google requieren Internet y tienen respaldo local del sistema.
+Cambios: nueva etiqueta del estudio, periodo académico, tres infografías RRSS, reel MP4, doodle con comentario y crédito, tarjeta de chaqueta interactiva.
+Entrevista de Pedro: acceso retirado temporalmente por falta de archivo. Se conserva la V04 como respaldo.
 Estudio web: datos agregados de ENCUESTA.xlsx (172 registros; bases válidas por pregunta), filtros por edad. PDF original incluido sin modificar. No se incluye Excel ni PBIX en el sitio público.
-Pendientes: entrevista Pedro, reel, galería moda vintage definitiva, aprobación final de retrato, revisión de fuentes y pruebas/publicación.
+Pruebe los botones, filtros, galerías y reproducción antes de presentar. La prueba automatizada de navegador local fue bloqueada por el entorno; se verificaron sintaxis JS y rutas HTML. No se ha publicado en Internet.
+
+Versión 1.0: Dos modelos de consumo abre la composición completa centrada. Cierre con la X superior derecha, Escape o clic exterior. Las demás funciones de V05 se conservan.
